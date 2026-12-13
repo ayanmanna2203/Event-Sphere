@@ -3,6 +3,7 @@ import Footer from "./components/Footer"
 import Navbar from "./components/Navbar"
 import NotFound from "./pages/NotFound"
 import { House } from "lucide-react"
+import HomePages from "./pages/HomePages"
 
 
 function App() {
@@ -13,7 +14,7 @@ function App() {
     <Navbar/>
     <div className="flex-1">
         <Routes>
-      <Route path="/" element = {<h1>Home</h1>}/>
+      <Route path="/" element = {<HomePages/>}/>
       <Route path="*" element = {<NotFound/>}/>
     </Routes>
     </div>
